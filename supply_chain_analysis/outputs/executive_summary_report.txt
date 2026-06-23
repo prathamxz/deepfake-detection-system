@@ -1,0 +1,48 @@
+======================================================================
+  SUPPLY CHAIN ANALYSIS - EXECUTIVE SUMMARY REPORT
+======================================================================
+
+--- KEY PERFORMANCE INDICATORS ---
+  Total Revenue                 :   24,827,499.74
+  Avg Revenue per Order         :       24,827.50
+  Total Costs                   :   10,333,957.20
+  Total Profit                  :   14,493,542.54
+  Avg Profit Margin %           :           17.66
+  Avg Defect Rate               :          0.0982
+  Max Defect Rate               :          0.3742
+  Avg Lead Time (days)          :            18.8
+  On-Time Delivery %            :           81.0%
+  Total Shipping Cost           :      349,033.07
+  Avg Shipping Cost             :          349.03
+  Total Products Sold           :        257732.0
+
+--- ML MODEL PERFORMANCE ---
+  Best Revenue Model            : XGBoost
+  Best R2 Score                 : 0.9741
+  Best Defect Model             : Logistic Regression
+  Best AUC Score                : 0.6946
+
+--- KEY FINDINGS ---
+  1. Top revenue product: 'skincare' generating 8,878,196 in total revenue.
+  2. Highest defect rate: 'Supplier A' at 0.1937. Best: 'Supplier D'.
+  3. Most expensive transport: 'Air'. Most cost-effective: 'Rail'.
+  4. Highest lead time route: 'Route B' averaging 28.1 days.
+  5. 247 products (24.7%) have critically low stock levels.
+
+--- ACTIONABLE RECOMMENDATIONS ---
+  1. Prioritize inventory replenishment for top-revenue product types to avoid stockouts.
+  2. Audit and renegotiate contracts with high-defect-rate suppliers. Set defect SLAs.
+  3. Switch short-distance shipments from Air to Road/Rail — potential 40-60% cost reduction.
+  4. Investigate Route B delays: negotiate better SLAs or explore alternate logistics partners.
+  5. Implement automated reorder triggers when stock falls below Q1 threshold.
+  6. Use the ML revenue model to forecast demand and align production volumes proactively.
+  7. Create a monthly supplier scorecard review process tracking: defect rate, lead time, cost.
+  8. Segment customers by demographics and tailor product bundles to highest-revenue segments.
+
+--- FILES GENERATED ---
+  plots/  : 27 visualization charts
+  models/ : revenue_model.pkl, defect_classifier.pkl, shipping_cost_model.pkl
+  outputs/: regression_results.csv, classification_results.csv
+  data/   : supply_chain_data.csv, supply_chain_clean.csv
+
+======================================================================
